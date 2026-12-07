@@ -1,0 +1,43 @@
+/* Partial N3220 limits for the target's integer model. */
+#ifndef __NYANCC_LIMITS_H
+#define __NYANCC_LIMITS_H
+#define __STDC_VERSION_LIMITS_H__ 202311L
+#define BITINT_MAXWIDTH 64
+#define BOOL_WIDTH 1
+#define BOOL_MAX 1
+#define CHAR_BIT 8
+#define MB_LEN_MAX 16
+#define CHAR_WIDTH 8
+#define SCHAR_WIDTH 8
+#define UCHAR_WIDTH 8
+#define SHRT_WIDTH 16
+#define USHRT_WIDTH 16
+#define INT_WIDTH 32
+#define UINT_WIDTH 32
+#define LONG_WIDTH __NYANCC_LONG_WIDTH__
+#define ULONG_WIDTH __NYANCC_ULONG_WIDTH__
+#define LLONG_WIDTH __NYANCC_LLONG_WIDTH__
+#define ULLONG_WIDTH __NYANCC_ULLONG_WIDTH__
+#define SCHAR_MIN (-127 - 1)
+#define SCHAR_MAX 127
+#define UCHAR_MAX 255
+#if defined(__NYANCC_CHAR_UNSIGNED__)
+#define CHAR_MIN 0
+#define CHAR_MAX UCHAR_MAX
+#else
+#define CHAR_MIN SCHAR_MIN
+#define CHAR_MAX SCHAR_MAX
+#endif
+#define SHRT_MIN (-32767 - 1)
+#define SHRT_MAX 32767
+#define USHRT_MAX 65535
+#define INT_MIN (-2147483647 - 1)
+#define INT_MAX 2147483647
+#define UINT_MAX 4294967295U
+#define LONG_MIN __NYANCC_LONG_MIN__
+#define LONG_MAX __NYANCC_LONG_MAX__
+#define ULONG_MAX __NYANCC_ULONG_MAX__
+#define LLONG_MIN __NYANCC_LLONG_MIN__
+#define LLONG_MAX __NYANCC_LLONG_MAX__
+#define ULLONG_MAX __NYANCC_ULLONG_MAX__
+#endif

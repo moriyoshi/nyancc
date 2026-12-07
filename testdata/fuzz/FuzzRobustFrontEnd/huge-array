@@ -1,0 +1,2 @@
+go test fuzz v1
+string("char x[9223372036854775807];char y[1<<62][4];\x0aint f(void){return sizeof x;}\x0a")

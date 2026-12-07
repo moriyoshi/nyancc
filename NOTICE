@@ -1,0 +1,20 @@
+nyancc
+Copyright 2026 Moriyoshi Koizumi
+
+This product includes software developed by Moriyoshi Koizumi.
+
+This product uses nyanjit (https://github.com/moriyoshi/nyanjit) as its code
+generation backend and bao (https://github.com/moriyoshi/bao) for Go object
+files.
+Copyright 2026 Moriyoshi Koizumi
+nyanjit and bao are licensed under the Apache License, Version 2.0.
+
+This product uses PureGo (github.com/ebitengine/purego) for foreign calls.
+Copyright 2022 The Ebitengine Authors
+PureGo is licensed under the Apache License, Version 2.0.
+https://github.com/ebitengine/purego
+
+This product uses golang.org/x/sys and golang.org/x/text.
+Copyright 2009 The Go Authors, under the BSD 3-Clause License.
+https://github.com/golang/sys/blob/master/LICENSE
+https://github.com/golang/text/blob/master/LICENSE

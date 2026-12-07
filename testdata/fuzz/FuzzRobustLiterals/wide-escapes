@@ -1,0 +1,2 @@
+go test fuzz v1
+string("L\x22\x5cx\x22 u8'\x5c777' U\x22\x5cU00110000\x22 '\x5cud800'")

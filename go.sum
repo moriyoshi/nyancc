@@ -1,0 +1,12 @@
+github.com/ebitengine/purego v0.12.0-alpha.2 h1:Ud79qNQcoEo9eML7wGvKlng7ttq5L3nQsYmL/lJWsAY=
+github.com/ebitengine/purego v0.12.0-alpha.2/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
+github.com/moriyoshi/bao v0.0.9 h1:UprDq4dTF7dWnVIw0YB4pgUjBQv8JtrLOVj3I6H793A=
+github.com/moriyoshi/bao v0.0.9/go.mod h1:BW7A6Y70IVE9BiQI6VfFxKUfz06Q9fvxJUQaqxujC3w=
+github.com/moriyoshi/bao v0.0.10-0.20261208021901-81e16e9ea9c1 h1:2kst4Y31s7PXxvltidfI9p4K8pR48y/Qf8UV5oU5Z04=
+github.com/moriyoshi/bao v0.0.10-0.20261208021901-81e16e9ea9c1/go.mod h1:BW7A6Y70IVE9BiQI6VfFxKUfz06Q9fvxJUQaqxujC3w=
+github.com/moriyoshi/bao v0.0.10-0.20261208222726-b19ac683ac77 h1:Av4o5f5+euN1vq9sxAW8mSmcuvr3ZBK6WzpZOxh5O3E=
+github.com/moriyoshi/bao v0.0.10-0.20261208222726-b19ac683ac77/go.mod h1:BW7A6Y70IVE9BiQI6VfFxKUfz06Q9fvxJUQaqxujC3w=
+golang.org/x/sys v0.31.0 h1:ioabZlmFYtWhL+TRYpcnNlLwhyxaM9kWTDEmfnprqik=
+golang.org/x/sys v0.31.0/go.mod h1:BJP2sWEmIv4KK5OTEluFJCKSidICx8ciO85XgH3Ak8k=
+golang.org/x/text v0.36.0 h1:JfKh3XmcRPqZPKevfXVpI1wXPTqbkE5f7JA92a55Yxg=
+golang.org/x/text v0.36.0/go.mod h1:NIdBknypM8iqVmPiuco0Dh6P5Jcdk8lJL0CUebqK164=

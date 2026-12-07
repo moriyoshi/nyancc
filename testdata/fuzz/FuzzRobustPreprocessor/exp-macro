@@ -1,0 +1,2 @@
+go test fuzz v1
+string("#define D(x) x x\x0a#define E(x) D(D(D(D(D(D(D(D(x))))))))\x0aint a=E(E(E(E(1))));\x0a")

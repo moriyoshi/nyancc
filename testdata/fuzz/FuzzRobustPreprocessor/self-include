@@ -1,0 +1,2 @@
+go test fuzz v1
+string("#include \x22self.h\x22\x0a#define A A\x0aint A;\x0a")
